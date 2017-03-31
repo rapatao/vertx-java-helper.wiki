@@ -1,6 +1,4 @@
-# Handlers
-
-## AsyncHandler
+# AsyncHandler
 
 Provides a utility class to encapsulate and process AsyncResult of Vert.x.
 
